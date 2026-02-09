@@ -1,0 +1,80 @@
+/* Page Background */
+.auth-container {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Left Panel */
+.left-panel {
+  background-color: #ffffff;
+}
+
+.app-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+/* Right Panel */
+.right-panel {
+  background-color: #ffffff;
+}
+
+/* Form */
+.auth-form {
+  max-width: 420px;
+  margin-left: auto;
+}
+
+.auth-form h2 {
+  font-weight: 700;
+  color: #111827;
+}
+
+.auth-form p {
+  color: #6b7280;
+}
+
+/* Inputs */
+.form-control {
+  padding: 12px;
+  border-radius: 6px;
+}
+
+/* Button */
+.btn-primary {
+  background-color: #00a8e8;
+  border: none;
+  padding: 12px;
+  font-size: 18px;
+}
+
+.btn-primary:hover {
+  background-color: #0096cf;
+}
+
+/* Links */
+.auth-link {
+  font-size: 14px;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+/* Validation */
+.error-text {
+  font-size: 13px;
+  color: #dc2626;
+  margin-top: 4px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .auth-form {
+    margin: auto;
+  }
+}
